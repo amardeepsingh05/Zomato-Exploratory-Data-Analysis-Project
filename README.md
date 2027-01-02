@@ -82,3 +82,7 @@ The CSV file contains **148 records and 7 columns**.
 ## Conclusion
 
 Dining is the largest category and has the highest total votes, while Buffet has the highest average cost for two. Table booking is uncommon, and online ordering is associated with higher ratings in this sample. These results describe only the 148 supplied records and should not be generalized to all Zomato restaurants.
+
+## Author
+   Amardeep Singh
+   
